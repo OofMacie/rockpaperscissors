@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="header">
+        <h1 class="title">Rock Paper Scissors</h1>
+    </header>
+    <main>
+        <div id="player-choice">
+            <h2 id="player-header">Pick your option</h2>
+            <div id="player-btns">
+                <button value="Rock">Rock</button>
+                <button value="Paper">Paper</button>
+                <button value="Scissors">Scissors</button>
+            </div>
+        </div>
+        <div id="computer-choice">
+            <h2 id="computer-header">Computer Option</h2>
+        </div>
+        <section id="choice-box">
+            <h3 class="loader"></h3>
+        </section>
+        <div id="score-card">
+            <table>
+                <header>Score Card</header>
+                <thead>
+                    <tr>
+                        <th scope="col"></th>
+                        <th scope="col">Player</th>
+                        <th scope="col">Computer</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Score</th>
+                        <td id="player-score"></td>
+                        <td id="computer-score"></td>
+                    </tr>
+                 <!--Win Count
+                    <tr>
+                        <th scope="row">Wins</th>
+                        <td id="player-wins"></td>
+                        <td id="computer-wins"></td>
+                    </tr>
+                    -->
+                </tbody>
+                <tfoot>
+                    <!--Total <tr>
+                        <th scope="row">Total</th>
+                        <td id="player-total"></td>
+                        <td id="computer-total"></td>
+                    </tr>
+                -->
+                    <tr>
+                        <td colspan="3" id="winner-box"></td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+        <div id="reset-button">
+            <button id="reset">Reset</button>
+        </div>
+    </main>
+    <script src="js/script.js"></script>
+</body>
+</html>
