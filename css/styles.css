@@ -200,3 +200,15 @@ a:visited {
 a:active, a:hover {
     color:#e5bac7
 }
+
+/* Keyboard focus indicators */
+button:focus-visible {
+    outline: 3px solid #e5bac7;
+    outline-offset: 3px;
+}
+
+a:focus-visible {
+    outline: 3px solid #e5bac7;
+    outline-offset: 2px;
+    border-radius: 2px;
+}

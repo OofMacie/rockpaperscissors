@@ -24,9 +24,11 @@ buttons.forEach(button => {
         }
 
         e.target.classList.add('active'); // Add .active CSS Class
+        e.target.setAttribute('aria-pressed', 'true');
 
         if(prevButton !== null) {
             prevButton.classList.remove('active');  // Remove .active CSS Class
+            prevButton.setAttribute('aria-pressed', 'false');
         }
         prevButton = e.target;
                 
