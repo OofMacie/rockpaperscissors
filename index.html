@@ -4,6 +4,32 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rock Paper Scissors</title>
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://rockpaperscissors-macie.netlify.app/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Rock Paper Scissors">
+    <meta property="og:description" content="A browser-based Rock Paper Scissors game — pick Rock, Paper, or Scissors and challenge the computer. Built as part of The Odin Project Foundations curriculum by Macie Lanthier.">
+    <meta property="og:url" content="https://rockpaperscissors-macie.netlify.app/">
+    <meta property="og:site_name" content="Rock Paper Scissors">
+
+    <!-- Author / GitHub -->
+    <meta name="author" content="Macie Lanthier">
+    <link rel="me" href="https://github.com/OofMacie/rockpaperscissors">
+
+    <!--
+      Share image (not yet added):
+      Place a 1200×630px image at /og-image.png in the project root, then add:
+
+        <meta property="og:image" content="https://rockpaperscissors-macie.netlify.app/og-image.png">
+        <meta property="og:image:width" content="1200">
+        <meta property="og:image:height" content="630">
+
+      Alternatively, serve it through Netlify Image CDN at exact dimensions:
+        <meta property="og:image" content="/.netlify/images?url=/og-image.png&w=1200&h=630&fit=cover&fm=png">
+    -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
@@ -17,20 +43,20 @@
         <div id="player-choice">
             <h2 id="player-header">Pick your option</h2>
             <div id="player-btns">
-                <button value="Rock">Rock</button>
-                <button value="Paper">Paper</button>
-                <button value="Scissors">Scissors</button>
+                <button type="button" value="Rock" aria-pressed="false">Rock</button>
+                <button type="button" value="Paper" aria-pressed="false">Paper</button>
+                <button type="button" value="Scissors" aria-pressed="false">Scissors</button>
             </div>
         </div>
         <div id="computer-choice">
             <h2 id="computer-header">Computer Option</h2>
         </div>
-        <section id="choice-box">
-            <h3 class="loader"></h3>
+        <section id="choice-box" aria-live="polite" aria-label="Computer's choice">
+            <div class="loader" aria-hidden="true"></div>
         </section>
         <div id="score-card">
             <table>
-                <header>Score Card</header>
+                <caption>Score Card</caption>
                 <thead>
                     <tr>
                         <th scope="col"></th>
@@ -41,8 +67,8 @@
                 <tbody>
                     <tr>
                         <th scope="row">Score</th>
-                        <td id="player-score"></td>
-                        <td id="computer-score"></td>
+                        <td id="player-score">0</td>
+                        <td id="computer-score">0</td>
                     </tr>
                  <!--Win Count
                     <tr>
@@ -60,18 +86,19 @@
                     </tr>
                 -->
                     <tr>
-                        <td colspan="3" id="winner-box"></td>
+                        <td colspan="3" id="winner-box" aria-live="polite"></td>
                     </tr>
                 </tfoot>
             </table>
         </div>
         <div id="reset-button">
-            <button id="reset">Reset</button>
+            <button type="button" id="reset">Reset</button>
         </div>
         <footer id="footer">Rock Paper Scissors - 
             <a href=
-            "https://www.theodinproject.com/lessons/foundations-rock-paper-scissors" 
+            "https://www.theodinproject.com/lessons/foundations-rock-paper-scissors"
             target="_blank"
+            rel="noopener noreferrer"
             >© Odin Project</a><br>
             © Crafted by Macie Lanthier</footer>
     </main>
